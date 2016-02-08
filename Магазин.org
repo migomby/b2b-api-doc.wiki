@@ -1,0 +1,19 @@
+Получение данных магазина
+** GET /shop/info
+*** параметры
+
+|Параметр|Описание|
+|id|id магазина|
+|name|Название магазина (до 30 символов)|
+|description|Кратко о магазине|
+|balance|Баланс|
+|bonus|Бонус|
+|active|Статус|
+|contact_site|site магазина|
+|contact_icq|контактный icq|
+|contact_skype|контактный skype|
+|contact_email|контактный email|
+|address|id категории|
+|currency_nbrb|Курс USD Нац банка|
+|currency_base|Валюта прайса|
+|currency_rate|Курс USD|
