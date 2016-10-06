@@ -54,6 +54,12 @@
       string(4) "3146"
       ["category_name"]=>
       string(35) "Мобильные телефоны"
+      ["price_min"]=> 
+      string(6) "1232.4"
+      ["price_max"]=>    
+      string(6) "1593.3"
+      ["seller_cnt"]=>    
+      string(2) "18"
     }
     ["shop"]=>
     array(14) {
